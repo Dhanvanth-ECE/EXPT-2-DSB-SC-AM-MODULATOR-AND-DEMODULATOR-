@@ -40,11 +40,26 @@ after demodulation.
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
 
+<img width="1600" height="830" alt="WhatsApp Image 2026-12-28 at 11 05 35 PM" src="https://github.com/user-attachments/assets/f69fff0e-8955-4ba0-a5e3-e04b6f0f08ef" />
+
+<img width="1333" height="1600" alt="WhatsApp Image 2026-12-28 at 11 06 06 PM" src="https://github.com/user-attachments/assets/9eff8422-7d55-4d22-a186-01e165635585" />
+
 
 # CALCULATION
+
+<img width="1006" height="1600" alt="WhatsApp Image 2026-12-28 at 11 05 53 PM" src="https://github.com/user-attachments/assets/994d5a34-b1e2-4c0b-badd-d4ff06b2c97b" />
 
 
 # MODEL GRAPH
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-28 at 11 01 06 PM (1)" src="https://github.com/user-attachments/assets/74948c83-8375-4446-8f21-ef6e116f375d" />
+
+
+# MARK SPLIT UP
+
+<img width="1600" height="834" alt="WhatsApp Image 2026-12-28 at 11 06 20 PM" src="https://github.com/user-attachments/assets/c5d8e7c1-b91d-4098-9ee9-ded871f2defe" />
+
+
 # RESULT
 
+Thus, the Double side band suppressed carrier DSB-SC signal was successfully generated using Scilab.
