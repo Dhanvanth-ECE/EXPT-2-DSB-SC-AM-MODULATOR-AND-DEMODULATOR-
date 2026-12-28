@@ -48,3 +48,4 @@ after demodulation.
 
 # RESULT
 
+Thus, the Double Side band suppressed carrier (DSB-SC) signal was successfully generated using Scilab.
